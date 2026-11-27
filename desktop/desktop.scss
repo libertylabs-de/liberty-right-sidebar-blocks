@@ -2,7 +2,9 @@
 // we can't easily know if sidebar is active in
 // the current route in the parent elements in core
 // and therefore can't use grid or flexbox
-
+.liberty-right-sidebar {
+  margin: 30px 0 50px;
+}
 .rs-component {
   margin-bottom: 1.5em;
   padding: 20px;
