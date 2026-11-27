@@ -3,6 +3,7 @@ import Component from "@ember/component";
 import { computed } from "@ember/object";
 import { service } from "@ember/service";
 import { tagName } from "@ember-decorators/component";
+import bodyClass from "discourse/helpers/body-class";
 import RightSidebarBlocks from "../../components/right-sidebar-blocks";
 
 @tagName("")
@@ -27,15 +28,17 @@ export default class TcRightSidebar extends Component {
       let parentCategory = null;
 
       // check if current page is subcategory
-      const categoryArg = this.outletArgs.category;
+      const categoryArg =
+        this.outletArgs?.category ??
+        this.router?.currentRoute?.attributes?.category;
+
       if (
         categoryArg &&
         !categoryArg.has_children &&
         categoryArg.parent_category_id
       ) {
-        subcategory = this.router?.currentRoute?.attributes?.category?.slug;
-        parentCategory =
-          this.router?.currentRoute?.attributes?.category?.ancestors[0].slug;
+        subcategory = categoryArg.slug;
+        parentCategory = categoryArg.ancestors?.[0]?.slug;
       }
 
       return (
@@ -56,6 +59,7 @@ export default class TcRightSidebar extends Component {
 
   <template>
     {{#if this.showSidebar}}
+      {{bodyClass "has-right-sidebar"}}
       <div class="tc-right-sidebar">
         <RightSidebarBlocks />
       </div>
