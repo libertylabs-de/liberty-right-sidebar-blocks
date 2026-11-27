@@ -5,14 +5,13 @@
 
 .rs-component {
   margin-bottom: 1.5em;
-
+  padding: 20px;
+  background-color: var(--secondary);
+  border-radius: 1em;
   h3 {
     border-bottom: 1px solid var(--primary-low);
     padding-bottom: 0.5em;
     margin-bottom: 0.5em;
-    padding: 20px;
-    background-color: var(--secondary);
-    border-radius: 1em;
   }
 }
 
