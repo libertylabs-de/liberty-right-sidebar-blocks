@@ -84,7 +84,7 @@ export default class LibertyRightSidebar extends Component {
   <template>
     {{#if this.showSidebar}}
       {{bodyClass "has-right-sidebar"}}
-      <div class="tc-right-sidebar">
+      <div class="liberty-right-sidebar">
         <RightSidebarBlocks />
       </div>
     {{/if}}
