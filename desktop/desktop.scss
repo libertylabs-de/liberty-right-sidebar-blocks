@@ -23,7 +23,11 @@
 }
 
 .rs-component {
-  margin-bottom: 1.5em;
+  margin: 30px 0 50px;
+  padding: 20px;
+  background-color: var(--secondary);
+  border-radius: 1em;
+  box-shadow: 0 2px 6px rgba(0,0,0,.07),0 10.85px 24px rgba(0,0,0,.045),0 4.5px 10px rgba(0,0,0,.035),0 1.65px 3.65px rgba(0,0,0,.025);  
 
   h3 {
     border-bottom: 1px solid var(--primary-low);
